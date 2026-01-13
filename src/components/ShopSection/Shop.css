@@ -1,0 +1,55 @@
+.shop-section{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    background-color: rgb(35, 111, 252);
+}
+
+.box{
+    height: 350px;
+    width: 23%;
+    background-color: white;
+    padding: 20px 0px 15px;
+    margin-top: 15px;
+    border-radius: 10px;
+}
+
+.box-img img{
+    height: 250px;
+    width: 100%;
+    background-size: cover;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+    border-radius: 10px;
+}
+
+.box-content{
+    margin-left: 1rem;
+    margin-right: 1rem;
+}
+
+.box-content h2{
+    color: black;
+    border-radius: 5px;
+    display: inline;
+}
+
+.link{
+    text-decoration: none;
+    color: blue;
+}
+
+
+
+
+#banner{
+    width: 100%;
+    height: 40vh;
+    margin-left: 20px;
+    margin-right: 20px;
+    background-size: cover;
+    background-position: center;
+    box-shadow: 10px 10px 10px 10px rgba(0, 0, 0, 0.20);
+    background-image: var(--banner-image);
+    background-repeat: no-repeat;
+}

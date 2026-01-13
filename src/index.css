@@ -1,0 +1,9 @@
+*{
+    margin: 0;
+    font-family: Arial;
+    border: border-box;
+}
+
+.section-m1{
+    margin: 20px 0;
+}
